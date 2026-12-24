@@ -1,14 +1,27 @@
-# ONI-Duck
+<div align="center">
+  <img src="docs/brand/exadious.png" width="136" alt="Exadious">
+  <h1>ONI-Duck</h1>
+  <hr width="85%">
+  <p>Review ESP32-S2 firmware for authorized USB input testing.</p>
+  <p>
+    <img alt="Board ESP32--S2" src="https://img.shields.io/badge/Board-ESP32--S2-E8212B?style=for-the-badge&amp;labelColor=1B191A">
+    <img alt="License MIT" src="https://img.shields.io/badge/License-MIT-242122?style=for-the-badge&amp;labelColor=B81721">
+  </p>
+  <p><a href="#disclaimer">Disclaimer</a> · <a href="#credits">Credits</a> · <a href="LICENSE">License</a></p>
+</div>
 
-**WiFi Rubber Ducky for the ESP32-S2** – a Wi-Fi-controlled USB keyboard (BadUSB) with a password-protected web interface.
+## About the project
+
+ONI-Duck is an educational project for people testing USB input on equipment they own or have explicit permission to use. The dry run lets a reviewer inspect a test without sending keystrokes to a computer.
+
+## Features
+
+<p align="left">
+  <img width="367" src="docs/features/en/check.svg" alt="Dry run — Review a test without typing on the host.">&nbsp;&nbsp; <img width="367" src="docs/features/en/screen.svg" alt="Live console — Monitor progress and stop an active test."></p>
 
 > ⚠️ **Use only on your own devices or with explicit permission.** This tool is intended for learning, testing and automation. Using it against computers you do not own or are not authorized to test may be illegal. You are solely responsible for how you use it.
 
 ---
-
-## What is it?
-
-An ESP32-S2 registers itself on a PC as a USB keyboard (and mouse) and types stored **Ducky Script** payloads. Everything is managed from a web interface over Wi-Fi – no driver, no app, no recompiling required.
 
 Inspired by [WiFiDuck](https://github.com/SpacehuhnTech/WiFiDuck) and [SuperWiFiDuck](https://github.com/ThingPulse/SuperWiFiDuck), rebuilt around the native USB of the ESP32-S2.
 
@@ -18,7 +31,7 @@ Inspired by [WiFiDuck](https://github.com/SpacehuhnTech/WiFiDuck) and [SuperWiFi
 - A USB data cable
 - Optional: the on-board RGB LED (WS2812 on GPIO18) is used as a status indicator
 
-## Features
+## Hardware and interface reference
 
 - USB HID: **keyboard, mouse and media/consumer keys**
 - **Web interface** (black/red/white theme, dark/light toggle, switchable interface language)
@@ -124,7 +137,7 @@ Update the firmware without a cable: in the Arduino IDE use *Sketch → Export C
 
 ## Releases
 
-Prebuilt firmware (if attached) can be found on the [Releases](../../releases) page. Flash it with [esptool](https://github.com/espressif/esptool) or the [ESP Web Tools](https://esphome.github.io/esp-web-tools/) flasher at offset `0x0`. Otherwise build it yourself with the Arduino IDE as described above.
+Prebuilt firmware (if attached) can be found on the [Releases](https://github.com/Exadious/ONI-Duck/releases) page. Flash it with [esptool](https://github.com/espressif/esptool) or the [ESP Web Tools](https://esphome.github.io/esp-web-tools/) flasher at offset `0x0`. Otherwise build it yourself with the Arduino IDE as described above.
 
 ---
 
@@ -141,3 +154,13 @@ This project is intended solely for testing, learning and educational purposes. 
 ## License
 
 Released under the **MIT License** – see [LICENSE](LICENSE). The reused `locale_*.h` and `usb_hid_keys.h` files keep their original license notices.
+
+<div align="center">
+
+EXADIOUS
+
+BUILDING TOOLS. CREATING EXPERIENCES.
+
+Made with passion by Exadious.
+
+</div>
