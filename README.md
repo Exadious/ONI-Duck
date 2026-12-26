@@ -8,6 +8,7 @@
     <img alt="License MIT" src="https://img.shields.io/badge/License-MIT-242122?style=for-the-badge&amp;labelColor=B81721">
   </p>
   <p><a href="#disclaimer">Disclaimer</a> · <a href="#credits">Credits</a> · <a href="LICENSE">License</a></p>
+  <p><strong>English</strong> · <a href="README.de.md">Deutsch</a> · <a href="README.fr.md">Français</a> · <a href="README.ru.md">Русский</a></p>
 </div>
 
 ## About the project
@@ -154,6 +155,10 @@ This project is intended solely for testing, learning and educational purposes. 
 ## License
 
 Released under the **MIT License** – see [LICENSE](LICENSE). The reused `locale_*.h` and `usb_hid_keys.h` files keep their original license notices.
+
+## Contributors
+
+Exadious
 
 <div align="center">
 
